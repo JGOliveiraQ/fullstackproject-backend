@@ -1,7 +1,7 @@
 {
-  "name": "crud-usuarios-nodejs",
+  "name": "fullstackproject-backend",
   "version": "1.0.0",
-  "description": "CRUD simples de usuários com Node.js, Express e Mongoose",
+  "description": "API REST de produtos com Node.js, Express e Mongoose",
   "main": "src/server.js",
   "scripts": {
     "start": "node src/server.js",
