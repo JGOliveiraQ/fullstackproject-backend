@@ -165,16 +165,12 @@ Erros de validação e de recurso não encontrado retornam JSON no formato:
 
 ## Deploy
 
-O frontend do projeto está configurado para consumir uma instância no Render:
-
-```text
-https://fullstackproject-backend-ag5n.onrender.com/produtos
-```
-
-Para publicar sua própria instância, configure `MONGODB_URI` e `PORT` nas variáveis de ambiente do Render e use:
+A API pode ser publicada em Render, Railway, Fly.io ou qualquer serviço que execute Node.js. Configure `MONGODB_URI` e `PORT` nas variáveis de ambiente e use:
 
 - **Build Command:** `npm install`
 - **Start Command:** `npm start`
+
+Depois de publicar, ajuste `window.API_URL` no frontend para a URL pública da API.
 
 ## Licença
 
